@@ -1,0 +1,60 @@
+{
+  "default_bindings": [
+    {
+      "controller_type": "frame_controller",
+      "binding_url": "tcvr_bindings_frame.json"
+    }
+  ],
+  "action_sets": [
+    {
+      "name": "/actions/tc",
+      "usage": "leftright"
+    }
+  ],
+  "actions": [
+    {
+      "name": "/actions/tc/in/leave_cover",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/tc/in/recentre",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/tc/in/laser",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/tc/in/menu",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/tc/in/stick_click",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/tc/in/gun_b",
+      "type": "boolean"
+    },
+    {
+      "name": "/actions/tc/in/trigger",
+      "type": "vector1"
+    },
+    {
+      "name": "/actions/tc/in/grip",
+      "type": "vector1"
+    },
+    {
+      "name": "/actions/tc/in/stick",
+      "type": "vector2"
+    },
+    {
+      "name": "/actions/tc/in/aim",
+      "type": "pose"
+    },
+    {
+      "name": "/actions/tc/out/buzz",
+      "type": "vibration"
+    }
+  ]
+}

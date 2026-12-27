@@ -1,0 +1,6 @@
+{
+  "cli": "psxrecomp_cli.py",
+  "id": "psxrecomp-tools",
+  "game_bin": "recompiler/build/psxrecomp-game",
+  "bios_bin": "recompiler/build/psxrecomp-bios"
+}
