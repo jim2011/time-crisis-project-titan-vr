@@ -1,0 +1,25 @@
+# Pushing a version tag (v1.0.0) publishes that version's files as a release.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse game files
+        run: |
+          if git ls-files | grep -iE '\.(bin|chd|cue|iso|pst|mcd|mcr|exe|dll)$|SCPH[0-9]+\.BIN|SLUS_|^(generated|disc|saves)/|^psxrecomp/generated/'; then
+            echo 'These must not be published.'; exit 1
+          fi
+      - name: Package and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          zip="time-crisis-project-titan-vr-${TAG#v}.zip"
+          git archive --format=zip --prefix=time-crisis-project-titan-vr/ -o "$zip" HEAD
+          gh release create "$TAG" "$zip" --verify-tag --title "Time Crisis: Project Titan VR ${TAG#v}" --notes-file .github/release-notes.md

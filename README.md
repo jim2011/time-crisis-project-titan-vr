@@ -22,7 +22,8 @@ Controller Bindings) while the game runs. That has not been tried.
 
 ## Set it up
 
-1. Download this project (**Code**, **Download ZIP**) and unpack it into a folder with a short path, such as `C:\Games\tc-vr`.
+1. Download the `time-crisis-project-titan-vr` ZIP from the [latest release](https://github.com/jim2011/time-crisis-project-titan-vr/releases/latest)
+   and unpack it into a folder with a short path, such as `C:\Games\tc-vr`.
 2. Double-click **Set up Time Crisis VR.cmd**. Choose your disc image, then your BIOS.
 3. Wait. Setup checks both files, downloads a compiler into the same folder, turns the game into source code and builds it.
    That takes several minutes. At the end there is a shortcut on your desktop.
